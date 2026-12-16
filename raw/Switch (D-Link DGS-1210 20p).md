@@ -9,7 +9,7 @@ After connecting my laptop to the switch's port, a new interface showed up.
        valid_lft forever preferred_lft forever
 ```
 I noticed there's still no ipv4 yet, but i still tried to access the web management site at http://10.90.90.90. As expected, it didn't work.
-![[Pasted image 20261217005535.png]]
+![Pasted image 20261217005535](Pasted%20image%2020261217005535.png)
 Then i set a temporary IP for my laptop interface within the same subnet. The second check displays the IP and I could access the management site.
 ```bash
 ~ ❯ sudo ip a add 10.90.90.1/24 dev enp3s0f3u1
@@ -21,19 +21,19 @@ Then i set a temporary IP for my laptop interface within the same subnet. The se
     inet 10.90.90.1/24 scope global enp3s0f3u1
        valid_lft forever preferred_lft forever
 ```
-![[Pasted image 20261217005941.png]]
+![Pasted image 20261217005941](Pasted%20image%2020261217005941.png)
 Using the default credentials (`admin`), the setup wizard pops up for these configurations:
 - IP Information (address, network mask, gateway)
 - New password
 - SNMP (enable/disable)
 I could then access the web interface.
-![[Pasted image 20261217011758.png]]
+![Pasted image 20261217011758](Pasted%20image%2020261217011758.png)
 Before anything, i looked on how i could save my configs so they don't get lost during reboots. As in the image, it's conveniently placed first on the Tool Bar.
-![[Pasted image 20261217013316.png]]
+![Pasted image 20261217013316](Pasted%20image%2020261217013316.png)
 Under Tools/Configuration Backup & Restore, we can save configs locally or restore from a local config file, whether through http or tftp.
-![[Pasted image 20261217013659.png]]
+![Pasted image 20261217013659](Pasted%20image%2020261217013659.png)
 System time can be configured at L2 Functions/SNTP/Time Settings.
-![[Pasted image 20261217020529.png]]
+![Pasted image 20261217020529](Pasted%20image%2020261217020529.png)
 On my laptop, i configured a permanent ipv4 address using nmcli.
 ```bash
 ~ ✗ sudo nmcli con add type ethernet ifname enp3s0f3u1 con-name to-switch ipv4.method manual ipv4.addresses 10.90.90.1/24 ipv4.never-default yes ipv6.method disabled
