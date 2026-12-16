@@ -10,8 +10,8 @@ My homelab notes, configs and progress log, kept to learn networking and self-ho
 ## Hardware
 | Device | Model | Role | Mgmt IP | Notes |
 |---|---|---|---|---|
-| Switch | D-Link DGS-1210-20 | Core L2 switch | 10.90.90.90 | HW rev F1, FW 6.20.007 |
-| Laptop | — | Admin / config machine | 10.90.90.1 | USB NIC enp3s0f3u1 |
+| [Switch](devices/dlink-dgs-1210-20.md) | D-Link DGS-1210-20 | Core L2 switch | 10.90.90.90 | HW rev F1, FW 6.20.007 |
+| [Laptop](devices/laptop.md) | — | Admin / config machine | 10.90.90.1 | USB NIC enp3s0f3u1 |
 
 ## Network
 ### Topology
