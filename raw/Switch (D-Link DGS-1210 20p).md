@@ -59,5 +59,8 @@ Connection 'to-switch' (a1806b67-7204-4010-82ca-107c2bc3198d) successfully added
 Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/11)
 ```
 now every time i reconnect the cable connection to my laptop, it automatically recognizes the interface and sets the ip.
+### Private VLAN
+For security practices, i kept only port 1 to 5 in the default VLAN, and others are removed. This will function as a private/local VLAN i use for practicing.
+![[Pasted image 20261222033847.png]]
 ## References
 1. [Official Guide](https://www.dlinktw.com.tw/online_manual/Switch/DGS-1210%20Series%20ver%20F1/images/pdf/4%20Web-based%20Switch%20Configuration.pdf) 
