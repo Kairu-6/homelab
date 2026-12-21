@@ -61,6 +61,6 @@ Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkMa
 now every time i reconnect the cable connection to my laptop, it automatically recognizes the interface and sets the ip.
 ### Private VLAN
 For security practices, i kept only port 1 to 5 in the default VLAN, and others are removed. This will function as a private/local VLAN i use for practicing.
-![[Pasted image 20261222033847.png]]
+![Pasted image 20261222033847](../assets/dgs1210-vlan-settings.png)
 ## References
 1. [Official Guide](https://www.dlinktw.com.tw/online_manual/Switch/DGS-1210%20Series%20ver%20F1/images/pdf/4%20Web-based%20Switch%20Configuration.pdf) 

@@ -30,4 +30,4 @@ Old HP laptop being reused as a server.
 |---|---|
 | [Phonebox](https://github.com/ersinkoc/phonebox) v0.12.0 | Config UI on 127.0.0.1:8765 only, reach it over an SSH tunnel. Redmi phone (2020) connected over USB (ADB). |
 
-Setup steps: [HP laptop server prep](../docs/hp-laptop-server-prep.md), [Phonebox setup](../docs/phonebox-setup.md).
+Setup steps: [HP laptop server prep](../docs/hp-laptop-server-prep.md), [Phonebox setup](../docs/phonebox-setup.md). Connection test over the switch: [laptop to laptop](../docs/laptop-connection-test.md).

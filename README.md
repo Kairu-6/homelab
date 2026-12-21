@@ -16,6 +16,13 @@ My homelab notes, configs and progress log, kept to learn networking and self-ho
 | Phone | Redmi (2020) | [Phonebox](docs/phonebox-setup.md) display | — | USB to HP laptop |
 
 ## Network
+### VLANs
+| VID | Name | Ports (untagged) | Purpose |
+|---|---|---|---|
+| 1 | default | 1-5 | Private/local practice VLAN |
+
+Details: [switch VLANs](devices/dlink-dgs-1210-20.md#vlans).
+
 ### Topology
 Current setup, all on 10.90.90.0/24 (the phone is USB only):
 
@@ -58,3 +65,5 @@ Details: [switch](devices/dlink-dgs-1210-20.md), [laptop](devices/laptop.md), [H
 - 2026-12-17: Switch first setup
 - 2026-12-21: [HP laptop server prep](logs/2026-12-21-hp-laptop-server-prep.md)
 - 2026-12-22: [Phonebox on the HP laptop](logs/2026-12-22-phonebox.md)
+- 2026-12-22: [Laptop to laptop connection test](logs/2026-12-22-laptop-connection-test.md)
+- 2026-12-22: [Switch private VLAN](logs/2026-12-22-switch-private-vlan.md)

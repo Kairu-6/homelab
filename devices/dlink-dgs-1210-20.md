@@ -33,6 +33,18 @@ From the Device Information page and Time Settings, 2026-12-17.
 | 802.1X | Disabled |
 | Safeguard Engine | Enabled |
 | Clock source | Local, set manually (no SNTP servers set) |
+| Asymmetric VLAN | Disabled |
+
+## VLANs
+From 802.1Q VLAN Settings, 2026-12-22. One static VLAN.
+
+| VID | Name | Untagged ports | Tagged ports | Purpose |
+|---|---|---|---|---|
+| 1 | default | 1-5 | none | Private/local VLAN for practicing |
+
+Ports 6-20 are removed from the default VLAN.
+
+![802.1Q VLAN Settings](../assets/dgs1210-vlan-settings.png)
 
 ## Where things are in the web UI
 | Task | Location |
