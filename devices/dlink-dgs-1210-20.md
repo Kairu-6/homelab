@@ -1,11 +1,13 @@
 # D-Link DGS-1210-20
 
-Core L2 switch.
+Core L2 switch. Bought used for RM300 ([why this one](../docs/switch-selection.md)).
 
 ## Specs
 | Field | Value |
 |---|---|
 | Device type | DGS-1210-20 Gigabit Ethernet Switch |
+| Ports | 16 gigabit + 4 SFP |
+| Management | Smart managed, web UI (VLANs, LACP, mirroring, ACLs, 802.1X) |
 | Hardware version | F1 |
 | Firmware version | 6.20.007 |
 | Boot version | 1.01.001 |

@@ -7,8 +7,8 @@ Plug the laptop into a switch port. A new interface shows up (`enp3s0f3u1`) with
 
 ```bash
 11: enp3s0f3u1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq state UP group default qlen 1000
-    link/ether 00:e0:4c:68:00:c0 brd ff:ff:ff:ff:ff:ff
-    altname enx00e04c6800c0
+    link/ether [redacted] brd ff:ff:ff:ff:ff:ff
+    altname [redacted]
     inet6 fe80::2bfd:ac63:85c6:b2ac/64 scope link noprefixroute
        valid_lft forever preferred_lft forever
 ```

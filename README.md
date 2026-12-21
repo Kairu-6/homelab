@@ -12,10 +12,25 @@ My homelab notes, configs and progress log, kept to learn networking and self-ho
 |---|---|---|---|---|
 | [Switch](devices/dlink-dgs-1210-20.md) | D-Link DGS-1210-20 | Core L2 switch | 10.90.90.90 | HW rev F1, FW 6.20.007 |
 | [Laptop](devices/laptop.md) | — | Admin / config machine | 10.90.90.1 | USB NIC enp3s0f3u1 |
+| [HP laptop](devices/hp-14-bs0xx.md) | HP Laptop 14-bs0xx | Server | 10.90.90.2 | Ubuntu 24.04, NIC eno1 |
+| Phone | Redmi (2020) | [Phonebox](docs/phonebox-setup.md) display | — | USB to HP laptop |
 
 ## Network
 ### Topology
-_To be determined (TBD)._
+Current setup, all on 10.90.90.0/24 (the phone is USB only):
+
+```mermaid
+graph TD
+    SW["D-Link DGS-1210-20<br/>switch<br/>10.90.90.90"]
+    LAP["Laptop<br/>admin<br/>10.90.90.1"]
+    HP["HP laptop<br/>server<br/>10.90.90.2"]
+    LAP -- "enp3s0f3u1 (USB NIC)" --- SW
+    HP -- "eno1" --- SW
+    PH["Redmi phone<br/>Phonebox"]
+    PH -- "USB (ADB)" --- HP
+```
+
+Details: [switch](devices/dlink-dgs-1210-20.md), [laptop](devices/laptop.md), [HP laptop](devices/hp-14-bs0xx.md).
 
 ## Repo structure
 ```
@@ -41,3 +56,5 @@ _To be determined (TBD)._
 
 ## Changelog
 - 2026-12-17: Switch first setup
+- 2026-12-21: [HP laptop server prep](logs/2026-12-21-hp-laptop-server-prep.md)
+- 2026-12-22: [Phonebox on the HP laptop](logs/2026-12-22-phonebox.md)
